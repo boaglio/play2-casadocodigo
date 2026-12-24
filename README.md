@@ -3,6 +3,14 @@ play2-casadocodigo
 
 Livro Play 2 - Casa do Código
 
+## Variáveis de ambiente
+
+| Variável | Uso |
+|---|---|
+| `APPLICATION_SECRET` | chave secreta do Play, obrigatória em produção (gere com `activator play-generate-secret`) |
+| `FACEBOOK_CLIENT_ID` e `FACEBOOK_CLIENT_SECRET` | login com Facebook |
+| `DATABASE_URL` | banco de dados no Heroku (`heroku.conf`) |
+
 
 > ![Compre agora](https://github.com/boaglio/boaglio/blob/master/play.png)
 >
